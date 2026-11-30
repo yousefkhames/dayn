@@ -1,0 +1,13 @@
+{
+  "name": "dayn",
+  "version": "1.0.0",
+  "description": "Dayn: debt payoff planner (snowball/avalanche) with debt-free date. Arabic + English, offline, private.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "sh tests/run.sh"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}
